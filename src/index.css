@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-judicial-blue: #003366;
+  --color-judicial-gold: #FFCC00;
+  --color-judicial-light: #F8FAFC;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    --bg: #F8FAFC;
+    --ink: #0F172A;
+    --line: #E2E8F0;
+    --card-bg: #FFFFFF;
+  }
+
+  .dark {
+    --bg: #0F172A;
+    --ink: #F8FAFC;
+    --line: #1E293B;
+    --card-bg: #1E293B;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+@layer components {
+  .judicial-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  }
+}

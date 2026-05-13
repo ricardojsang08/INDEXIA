@@ -1,0 +1,5 @@
+{
+  "name": "Extractor de Datos de Archivo Judicial",
+  "description": "Herramienta avanzada para la extracción de datos estructurados de rótulos y expedientes judiciales mediante IA de Gemini, con exportación e importación de Excel.",
+  "requestFramePermissions": []
+}
